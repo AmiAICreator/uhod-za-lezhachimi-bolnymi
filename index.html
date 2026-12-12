@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уход за лежачим больным: алгоритмы и видео</title>
+<style>
+:root{--navy:#0d2f6b;--blue:#1f5fbf;--pale:#eaf1fb;--ink:#12233f;--mute:#4a5d7a;--red:#c42b25;--redbg:#fdecea;--line:#cfdcf0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;font:17px/1.55 "Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,summary{font-family:Georgia,"Times New Roman",serif;color:var(--navy)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--navy)}
+.bar{max-width:780px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font:700 18px/1.2 Georgia,serif;color:var(--navy)}
+.sos{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:8px;white-space:nowrap}
+nav{max-width:780px;margin:0 auto;padding:0 16px 8px;display:flex;gap:8px;overflow-x:auto}
+nav a{flex:none;color:var(--navy);background:var(--pale);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:15px}
+main{max-width:780px;margin:0 auto;padding:0 16px 40px}
+.hero{padding:32px 0 8px}
+.hero h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0 0 12px}
+.hero p{margin:0;color:var(--mute);font-size:19px}
+h2{font-size:26px;margin:36px 0 12px}
+.before ul,.urgent ul{margin:0;padding-left:20px}
+.before{background:var(--pale);border-radius:12px;padding:16px 20px}
+.urgent{background:var(--redbg);border-left:6px solid var(--red);border-radius:6px;padding:14px 20px;margin-top:16px}
+.urgent b,.flag b{color:var(--red)}
+details{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:#fff}
+summary{cursor:pointer;list-style:none;padding:16px;font-size:21px;font-weight:700;display:flex;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font:700 18px/34px Arial,sans-serif;text-align:center}
+summary small{display:block;font:400 15px/1.3 "Segoe UI",Arial,sans-serif;color:var(--mute)}
+summary::after{content:"+";margin-left:auto;font-size:26px;color:var(--blue)}
+details[open]>summary::after{content:"−"}
+details[open]>summary{border-bottom:1px solid var(--line)}
+.body{padding:4px 16px 18px}
+h3{font-size:19px;margin:20px 0 6px}
+ol{margin:0;padding:0;list-style:none;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding:8px 0 8px 44px;border-bottom:1px solid #edf2fa}
+ol li::before{content:counter(s);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:8px;background:var(--pale);color:var(--blue);font-weight:700;text-align:center;line-height:30px}
+.note{color:var(--mute);font-size:15px;margin:8px 0 0}
+.safe{background:var(--pale);border-radius:8px;padding:12px 16px;margin-top:16px}
+.flag{background:var(--redbg);border-left:6px solid var(--red);border-radius:6px;padding:12px 16px;margin-top:12px}
+.safe ul,.flag ul{margin:6px 0 0;padding-left:20px}
+video{width:100%;border-radius:10px;background:#000;margin-top:12px;display:block}
+.soon{margin-top:12px;border:2px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--mute)}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #edf2fa;cursor:pointer}
+.chk input{width:22px;height:22px;margin-top:2px;accent-color:var(--blue);flex:none}
+.chk b{color:var(--navy);min-width:52px}
+.chk input:checked~span{color:#8a9ab3;text-decoration:line-through}
+button{font:inherit;margin-top:14px;padding:10px 18px;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
+footer{background:var(--navy);color:#dbe6f8;padding:22px 16px;font-size:15px}
+footer p{max-width:780px;margin:0 auto}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><div class="logo">Уход за лежачим больным</div><a class="sos" href="tel:103">Скорая 103</a></div>
+<nav><a href="#rules">Правила</a><a href="#algo">Алгоритмы</a><a href="#day">Чек-лист дня</a></nav>
+</header>
+<main>
+<section class="hero">
+<h1>Делай по шагам, знай опасные признаки</h1>
+<p>Пошаговые алгоритмы, правила безопасности и видео для тех, чей близкий лежит в больнице или дома.</p>
+</section>
+
+<section id="rules">
+<h2>Перед любым действием</h2>
+<div class="before"><ul>
+<li>Вымой руки</li><li>Спокойно объясни пациенту, что будешь делать</li><li>Приготовь всё заранее</li><li>Встань с удобной стороны</li>
+</ul></div>
+<div class="urgent"><b>Срочно звоните 103, если:</b><ul>
+<li>температура выше 38,5 °C или ниже 36 °C</li><li>внезапная вялость, потеря сознания</li><li>судороги</li><li>кровь в моче или кале</li><li>нет мочи 12 часов</li>
+</ul></div>
+</section>
+
+<section id="algo"><h2>Алгоритмы</h2><div id="list"></div></section>
+
+<section id="day">
+<h2>Чек-лист на день</h2>
+<p class="note">Поворот каждые 2 часа, в том числе ночью. Отмечайте выполненное: отметки хранятся только на этом телефоне.</p>
+<div class="chk" id="chk"></div>
+<button id="reset" type="button">Сбросить отметки</button>
+</section>
+</main>
+<footer><p>Материал справочный и не заменяет консультацию врача. Учебный проект студентов-медиков. При любых сомнениях звоните 103.</p></footer>
+
+<script>
+var V='smena-belya.mp4';
+var A=[
+{t:'Поворот на бок',lead:'Каждые 2 часа, даже ночью',video:null,
+parts:[
+{t:'Шаги',s:['Согните дальнюю ногу в колене','Положите руку на плечо и таз','Плавно перекатите на бок (к себе)','Подложите валик под спину','Расправьте руку и ухо']},
+{t:'Осмотр кожи каждое утро',s:['Поверните больного на бок','Осмотрите спину, крестец, пятки, затылок','Отметьте любые пятна, покраснения, трещины']}],
+safe:['Не переворачивайте через голову','Не тяните за одну руку','Не делайте рывков'],
+flags:['Крик или стон при любом движении: возможен перелом','Конечность «висит плетью» после поворота','Покраснение на спине не проходит через 30 минут','Покраснение не бледнеет при надавливании пальцем','Мокнущая рана, пузыри, чёрный струп']},
+{t:'Гигиена',lead:'Тело, рот, памперс',video:null,
+parts:[
+{t:'Обтирание тела',s:['Поверните больного на бок','Смочите мягкую губку или салфетку тёплой водой','Протрите спину, ягодицы, заднюю поверхность бёдер сверху вниз','Поверните на спину, протрите лицо, шею, грудь, живот, руки, ноги','Каждую зону протирайте чистой стороной губки','Промокните насухо мягким полотенцем (не трите)','Нанесите крем или лосьон на сухие участки'],n:'Полностью 1 раз в день. Лицо, подмышки, пах: 2 раза в день.'},
+{t:'Полость рта',s:['Приподнимите голову на 30°','Намотайте на палец стерильный бинт или возьмите мягкую зубную щётку','Смочите тёплой кипячёной водой','Аккуратно протрите дёсны, язык, нёбо, внутреннюю поверхность щёк','Если больной в сознании, дайте прополоскать рот (шприц 20 мл без иглы, над тазиком)','Нанесите на губы гигиеническую помаду или вазелин'],n:'2 раза в день (утром, вечером) и после каждого кормления.'},
+{t:'Смена памперса',s:['Поверните на бок','Скатайте грязный памперс внутрь','Подмойте спереди назад','Промокните насухо','Нанесите крем с цинком','Наденьте чистый памперс'],n:'Каждые 4–6 часов и после стула.'}],
+safe:['Не засовывайте руку глубоко в глотку: это вызовет рвоту','Не используйте пасту, если нет возможности прополоскать','Если нет глотательного рефлекса, не вливайте жидкость, только протирайте бинтом','Вода не должна затекать под спину','Не используйте спирт, одеколон, перекись: они сушат кожу'],
+flags:['Рот: белый налёт, не снимающийся бинтом (молочница); кровоточивость дёсен; трещины, язвочки','Тело: гной, пузыри, чёрные пятна на коже; резкий запах даже после обтирания; кожа горячая на ощупь и сухая (возможна высокая температура)','Памперс: кровь на памперсе или туалетной бумаге; нет мочи 12 часов']},
+{t:'Смена постельного белья',lead:'Метод «переката»',video:V,
+parts:[{t:'Шаги',s:['Поверните больного на бок','Скатайте грязную простыню валиком к середине кровати','Положите чистую на свободную половину','Перекатите больного на чистую сторону','Уберите грязную','Расправьте чистую без единой складки']}],
+safe:['Простыня должна быть натянута как барабан','Не поднимайте больного за простыню'],flags:[]},
+{t:'Кормление и поение',lead:'Тёплая пюреобразная еда, небольшими порциями',video:null,
+parts:[
+{t:'Шаги',s:['Приподнимите голову на 30–45° (подушки или кровать)','Еда тёплая, пюреобразная','Чайная ложка на 2/3, поднесите к нижней губе','Ждите полного глотания','После еды голова приподнята ещё 15–20 минут']},
+{t:'Поение',s:['Каждые 1–1,5 часа по 2–3 глотка через трубочку']}],
+safe:['При кашле или поперхивании: поверните голову набок, похлопайте по спине. Если синеет, немедленно 103','При невозможности глотать прекратите кормление и вызовите скорую'],
+flags:['Кашель, поперхивание во время или после еды','Слюна течёт, не может глотнуть','Синюшность губ, одышка после еды','Рвота «фонтаном» или коричневая (кровь)']}
+];
+var h='';
+A.forEach(function(a,i){
+h+='<details'+(i==0?' open':'')+'><summary><span class="n">'+(i+1)+'</span><span>'+a.t+'<small>'+a.lead+'</small></span></summary><div class="body">';
+h+=a.video?'<video controls playsinline preload="metadata" poster="smena-belya.jpg"><source src="'+a.video+'" type="video/mp4">Видео не поддерживается в этом браузере.</video>':'<div class="soon">Видеоурок скоро появится</div>';
+a.parts.forEach(function(p){
+h+='<h3>'+p.t+'</h3><ol>'+p.s.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol>'+(p.n?'<p class="note">'+p.n+'</p>':'');
+});
+if(a.safe.length)h+='<div class="safe"><b>Правила безопасности</b><ul>'+a.safe.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>';
+if(a.flags.length)h+='<div class="flag"><b>Красные флаги</b><ul>'+a.flags.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><p style="margin:8px 0 0"><b>Если заметили это, вызывайте скорую: 103.</b></p></div>';
+h+='</div></details>';
+});
+document.getElementById('list').innerHTML=h;
+
+var D=[['06:00','Поворот на спину'],['06:15','Гигиена полости рта, умывание'],['06:30','Смена памперса, интимная гигиена'],['07:00','Завтрак'],['08:00','Поворот на левый бок, поение'],['10:00','Поворот на правый бок, поение, смена памперса'],['12:00','Поворот на спину, поение'],['12:30','Обед'],['14:00','Поворот на левый бок, смена памперса'],['15:00','Поение, обтирание тела'],['16:00','Поворот на правый бок'],['17:00','Поение'],['18:00','Поворот на спину, ужин'],['18:30','Гигиена полости рта'],['20:00','Поворот на левый бок, смена памперса, интимная гигиена'],['21:00','Поение'],['22:00','Поворот на правый бок'],['00:00','Поворот на спину'],['02:00','Поворот на левый бок'],['04:00','Поворот на правый бок']];
+var K='chk-day',st={};
+try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+var box=document.getElementById('chk');
+box.innerHTML=D.map(function(r,i){return '<label><input type="checkbox" data-i="'+i+'"'+(st[i]?' checked':'')+'><b>'+r[0]+'</b><span>'+r[1]+'</span></label>'}).join('');
+function save(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+box.addEventListener('change',function(e){st[e.target.dataset.i]=e.target.checked;save()});
+document.getElementById('reset').onclick=function(){st={};save();box.querySelectorAll('input').forEach(function(c){c.checked=false})};
+</script>
+</body>
+</html>
